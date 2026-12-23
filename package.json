@@ -1,0 +1,7 @@
+{
+  "name": "harmony-ocean-dbd-proxy",
+  "private": true,
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
